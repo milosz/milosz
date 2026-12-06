@@ -7,7 +7,7 @@ I work as a dedicated and enthusiastic DevOps engineer.
 ----
 Personal blog: https://sleeplessbeastie.eu
 
-Mastodon account: https://adventurousbeastie.eu/@milosz
+Mastodon account: https://fedibeastie.eu/@milosz
 
 <!--
 **milosz/milosz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
